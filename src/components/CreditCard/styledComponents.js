@@ -30,12 +30,12 @@ export const CreditCardImg = styled.div`
   padding: 45px;
   background-size: cover;
   background-position: center;
-  height: 320px; /* Fix height to prevent shifting */
+  height: 320px;
   position: relative;
   color: white;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end; /* Keeps text near bottom */
+  justify-content: flex-end;
 `
 export const CCNumber = styled.p`
   color: #fff;
@@ -52,13 +52,11 @@ export const Text = styled.p`
 export const CCName = styled.p`
   color: #fff;
   padding: 20px:
-  // font-size: 40px;
-  // font-weight: 800;
   font-size: 18px;
   font-weight: bold;
   letter-spacing: 2px;
   position: absolute;
-  bottom: 20px; /* Fix position inside card */
+  bottom: 20px;
 `
 export const RightCard = styled.div`
   width: 50%;
